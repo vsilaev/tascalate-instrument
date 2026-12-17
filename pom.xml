@@ -3,7 +3,7 @@
 
 	<groupId>net.tascalate.instrument</groupId>
 	<artifactId>net.tascalate.instrument.parent</artifactId>
-	<version>1.8.0</version>
+	<version>1.9.0</version>
 	<packaging>pom</packaging>
 
 	<name>Tascalate Instrument</name>
@@ -59,7 +59,7 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<license.header>../LICENSE</license.header>
-		<tascalate.asmx.version>9.10.1</tascalate.asmx.version>
+		<tascalate.asmx.version>9.11.1</tascalate.asmx.version>
 		<jna.version>5.14.0</jna.version>
 	</properties>
 
